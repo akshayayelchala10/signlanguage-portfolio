@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshaya Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO SCREEN -->
+<div id="intro">
+    <h1 class="intro-text">Welcome to My World of AI & Code</h1>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1 class="glow">Hi, I'm Akshaya Yelchala</h1>
+    <p>AIML Student | Building the Future with AI</p>
+
+    <img src="photo.jpeg" alt="Profile" class="profile-pic">
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+    <h2>Skills</h2>
+    <div class="cards">
+        <div class="card">Python</div>
+        <div class="card">Machine Learning</div>
+        <div class="card">HTML & CSS</div>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section class="section">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Indian Sign Language Recognition System</h3>
+        <p>
+            Developed an AI-based system that recognizes hand gestures (A–E) 
+            using computer vision and converts them into text output.
+        </p>
+        <p><strong>Tech:</strong> Python, OpenCV, ML</p>
+
+        <a href="https://github.com/yourusername/isl-project" target="_blank" class="github-link">
+            View on GitHub →
+        </a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About Me</h2>
+    <p>
+        I am an AIML student passionate about building real-world AI solutions.
+        I focus on combining machine learning with practical applications.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Email: akshayayelchala@gmail.com</p>
+</footer>
+
+<!-- IMAGE MODAL -->
+<div id="imageModal" class="modal">
+    <img class="modal-content" id="modalImg">
+</div>
+
+<!-- SCRIPT -->
+<script>
+const img = document.querySelector(".profile-pic");
+const modal = document.getElementById("imageModal");
+const modalImg = document.getElementById("modalImg");
+
+img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+}
+
+modal.onclick = function(){
+    modal.style.display = "none";
+}
+</script>
+
+</body>
+</html>
